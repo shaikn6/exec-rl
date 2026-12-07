@@ -2,7 +2,7 @@
 # (fresh Python 3.12 venv, macOS arm64, CPU). Ranges: requirements-ranges.txt.
 contourpy==1.4.0
 cycler==0.12.1
-filelock==4.2.4
+filelock==4.3.0
 fonttools==4.68.0
 fsspec==2026.9.0
 iniconfig==2.3.1
