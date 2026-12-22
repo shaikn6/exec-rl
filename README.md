@@ -1,6 +1,6 @@
 # exec-rl
 
-> **A from-scratch PPO agent that learns to beat TWAP and Almgren-Chriss at trade execution (simulation only).**
+> **A from-scratch PPO agent that learns to beat TWAP and Almgren-Chriss at trade execution when given a predictive alpha signal (simulation only).**
 
 [![CI](https://github.com/shaikn6/exec-rl/actions/workflows/ci.yml/badge.svg)](https://github.com/shaikn6/exec-rl/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
